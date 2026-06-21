@@ -1,3 +1,6 @@
 secrets.js
 *.txt
 *.network-response
+.env
+.env.*
+!.env.example
